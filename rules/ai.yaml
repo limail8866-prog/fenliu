@@ -218,6 +218,15 @@
   value: oaistatsig.com
   comment: upstream:v2fly:data/openai
 - type: DOMAIN-SUFFIX
+  value: openai.org
+  comment: upstream:v2fly:data/openai
+- type: DOMAIN-SUFFIX
+  value: openaimerge.com
+  comment: upstream:v2fly:data/openai
+- type: DOMAIN-SUFFIX
+  value: searchgpt.com
+  comment: upstream:v2fly:data/openai
+- type: DOMAIN-SUFFIX
   value: sora.com
   comment: upstream:v2fly:data/openai
 - type: DOMAIN-SUFFIX
@@ -233,7 +242,22 @@
   value: openaicom.imgix.net
   comment: upstream:v2fly:data/openai
 - type: DOMAIN-SUFFIX
+  value: ant.dev
+  comment: upstream:v2fly:data/anthropic
+- type: DOMAIN-SUFFIX
+  value: anthropic.team
+  comment: upstream:v2fly:data/anthropic
+- type: DOMAIN-SUFFIX
+  value: antspace.dev
+  comment: upstream:v2fly:data/anthropic
+- type: DOMAIN-SUFFIX
+  value: chatbotclaude.com
+  comment: upstream:v2fly:data/anthropic
+- type: DOMAIN-SUFFIX
   value: clau.de
+  comment: upstream:v2fly:data/anthropic
+- type: DOMAIN-SUFFIX
+  value: claude.app
   comment: upstream:v2fly:data/anthropic
 - type: DOMAIN-SUFFIX
   value: claude.com
@@ -242,16 +266,37 @@
   value: claude.dev
   comment: upstream:v2fly:data/anthropic
 - type: DOMAIN-SUFFIX
+  value: claude.new
+  comment: upstream:v2fly:data/anthropic
+- type: DOMAIN-SUFFIX
+  value: claude.site
+  comment: upstream:v2fly:data/anthropic
+- type: DOMAIN-SUFFIX
+  value: claudeacademy.com
+  comment: upstream:v2fly:data/anthropic
+- type: DOMAIN-SUFFIX
   value: claudemcpclient.com
   comment: upstream:v2fly:data/anthropic
 - type: DOMAIN-SUFFIX
   value: claudemcpcontent.com
   comment: upstream:v2fly:data/anthropic
 - type: DOMAIN-SUFFIX
+  value: claudepages.dev
+  comment: upstream:v2fly:data/anthropic
+- type: DOMAIN-SUFFIX
+  value: claudestudio.com
+  comment: upstream:v2fly:data/anthropic
+- type: DOMAIN-SUFFIX
   value: claudeusercontent.com
   comment: upstream:v2fly:data/anthropic
 - type: DOMAIN
   value: servd-anthropic-website.b-cdn.net
+  comment: upstream:v2fly:data/anthropic
+- type: DOMAIN
+  value: http-intake.logs.us5.datadoghq.com
+  comment: upstream:v2fly:data/anthropic
+- type: DOMAIN
+  value: o1158394.ingest.us.sentry.io
   comment: upstream:v2fly:data/anthropic
 - type: DOMAIN-SUFFIX
   value: geller-pa.googleapis.com
@@ -263,7 +308,16 @@
   value: robinfrontend-pa.googleapis.com
   comment: upstream:v2fly:data/google-deepmind
 - type: DOMAIN
+  value: alkalicore-pa.clients.google.com
+  comment: upstream:v2fly:data/google-deepmind
+- type: DOMAIN
   value: alkalicore-pa.clients6.google.com
+  comment: upstream:v2fly:data/google-deepmind
+- type: DOMAIN
+  value: alkalimakersuite-pa.clients.google.com
+  comment: upstream:v2fly:data/google-deepmind
+- type: DOMAIN
+  value: webchannel-alkalimakersuite-pa.clients.google.com
   comment: upstream:v2fly:data/google-deepmind
 - type: DOMAIN
   value: webchannel-alkalimakersuite-pa.clients6.google.com
@@ -288,6 +342,15 @@
   comment: upstream:v2fly:data/google-deepmind
 - type: DOMAIN
   value: geminiweb-pa.clients6.google.com
+  comment: upstream:v2fly:data/google-deepmind
+- type: DOMAIN
+  value: appsgenaiserver-pa.clients.google.com
+  comment: upstream:v2fly:data/google-deepmind
+- type: DOMAIN
+  value: appsgenaiserver-pa.clients6.google.com
+  comment: upstream:v2fly:data/google-deepmind
+- type: DOMAIN
+  value: appsgenaiserver-pa.googleapis.com
   comment: upstream:v2fly:data/google-deepmind
 - type: DOMAIN
   value: cloudaicompanion.googleapis.com
@@ -340,6 +403,12 @@
 - type: DOMAIN-SUFFIX
   value: aisandbox-pa.googleapis.com
   comment: upstream:v2fly:data/google-deepmind
+- type: DOMAIN
+  value: aicode.clients.google.com
+  comment: upstream:v2fly:data/google-deepmind
+- type: DOMAIN
+  value: aicode.clients6.google.com
+  comment: upstream:v2fly:data/google-deepmind
 - type: DOMAIN-SUFFIX
   value: aicode.googleapis.com
   comment: upstream:v2fly:data/google-deepmind
@@ -358,12 +427,24 @@
 - type: DOMAIN
   value: antigravity.googleapis.com
   comment: upstream:v2fly:data/google-deepmind
+- type: DOMAIN
+  value: antigravity.static.usercontent.goog
+  comment: upstream:v2fly:data/google-deepmind
 - type: DOMAIN-SUFFIX
   value: antigravity.google
+  comment: upstream:v2fly:data/google-deepmind
+- type: DOMAIN-SUFFIX
+  value: antigravity.google.com
   comment: upstream:v2fly:data/google-deepmind
 - type: DOMAIN-SUFFIX
   value: antigravity-unleash.goog
   comment: upstream:v2fly:data/google-deepmind
 - type: DOMAIN-SUFFIX
   value: stitch.withgoogle.com
+  comment: upstream:v2fly:data/google-deepmind
+- type: DOMAIN-SUFFIX
+  value: gemma.ai
+  comment: upstream:v2fly:data/google-deepmind
+- type: DOMAIN-SUFFIX
+  value: g.ai
   comment: upstream:v2fly:data/google-deepmind
